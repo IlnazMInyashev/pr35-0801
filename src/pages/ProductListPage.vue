@@ -41,7 +41,8 @@
 </template>
 
 <script setup>
-import { ref, computed, useRoute, useRouter } from 'vue-router'
+import { ref, computed } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 
 const route = useRoute()
 const router = useRouter()
