@@ -34,12 +34,14 @@
       <p v-if="filteredCourses.length === 0">Нет курсов в выбранной категории.</p>
     </div>
   </div>
+  <BackHome />
 </template>
 
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { fetchCourses } from '../data/courses'
+import BackHome from '../components/BackHome.vue'
 
 const route = useRoute()
 const router = useRouter()

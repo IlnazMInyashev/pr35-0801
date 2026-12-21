@@ -38,11 +38,13 @@
 
     <p v-if="filteredProducts.length === 0">Нет товаров по выбранному фильтру.</p>
   </div>
+  <BackHome />
 </template>
 
 <script setup>
 import { ref, computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import BackHome from '../components/BackHome.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -88,3 +90,4 @@ const setFilter = (value) => {
 .product-link { text-decoration: none; color: #333; }
 .product-link:hover { color: #42b983; }
 </style>
+

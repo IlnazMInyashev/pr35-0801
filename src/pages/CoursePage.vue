@@ -27,7 +27,7 @@
         <component :is="Component" :course="course" />
       </RouterView>
 
-      <RouterLink to="/courses" class="btn-back">← Назад к списку</RouterLink>
+      <RouterLink to="/courses" class="btn-back">Назад к списку</RouterLink>
     </div>
   </div>
 </template>

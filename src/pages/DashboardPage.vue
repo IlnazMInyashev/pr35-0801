@@ -2,12 +2,15 @@
   <div class="page">
     <h1>Личный кабинет</h1>
     <p>Вы авторизованы.</p>
+    <BackHome />
     <button @click="logout" class="btn-danger">Выйти</button>
   </div>
 </template>
 
 <script setup>
 import { useRouter } from 'vue-router'
+import BackHome from '../components/BackHome.vue'
+
 const router = useRouter()
 
 const logout = () => {
